@@ -32,8 +32,8 @@
   UN: SISSA, Trieste, et membre correspondant Istituto Veneto di Scienze, Lettere ed Arti & Accademia Nazionale dei Lincei
   TI: "Γ-convergence and stochastic homogenization for functionals in the 𝒜-free setting"
   contents: >-
-  We obtain a compactness result for Γ-convergence of integral functionals defined on 𝒜-free vector fields. This is used to study homogenization problems for these functionals without periodicity assumptions. More precisely, we prove that the homogenized integrand can be obtained by taking limits of minimum values of suitable minimization problems on large cubes, when the side length of these cubes tends to +∞, assuming that these limit values do not depend on the center of the cube. Under the usual stochastic periodicity assumptions, this result is then used to solve the stochastic homogenization problem by means of the subadditive ergodic theorem. 
-  Joint work with Rita Ferreira and Irene Fonseca.
+    We obtain a compactness result for Γ-convergence of integral functionals defined on 𝒜-free vector fields. This is used to study homogenization problems for these functionals without periodicity assumptions. More precisely, we prove that the homogenized integrand can be obtained by taking limits of minimum values of suitable minimization problems on large cubes, when the side length of these cubes tends to +∞, assuming that these limit values do not depend on the center of the cube. Under the usual stochastic periodicity assumptions, this result is then used to solve the stochastic homogenization problem by means of the subadditive ergodic theorem. 
+    Joint work with Rita Ferreira and Irene Fonseca.
   room: Salle de séminaire du CERMICS
   next: true
 - date: 2026/05/07
